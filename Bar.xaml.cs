@@ -69,7 +69,7 @@ public partial class Bar : Window
         CompactCover.Visibility = compact ? Visibility.Visible : Visibility.Collapsed;
         Wave.Margin = new Thickness(0, 0, voice.Connected ? 42 : 14, 0);
         Wave.SetPlaying(compact && playing, AllowWaveMotion.IsChecked);
-        Tween(AlbumBackdrop, OpacityProperty, playing && !call ? 0.26 : 0, 260);
+        Tween(AlbumBackdrop, OpacityProperty, compact || player ? 0.26 : 0, 260);
         if (next == state) return;
         bool first = state == null;
         state = next;
