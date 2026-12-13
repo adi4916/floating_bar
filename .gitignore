@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Local development notes and detailed setup instructions
+PROJECT_CONTEXT.md
+README.txt

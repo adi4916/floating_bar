@@ -1,0 +1,7 @@
+﻿<Application x:Class="FloatBar.App" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" StartupUri="Bar.xaml">
+ <Application.Resources>
+  <Size x:Key="IdleSize">126,38</Size>
+  <Size x:Key="CompactSize">190,42</Size>
+  <Size x:Key="ExpandedSize">370,195</Size>
+ </Application.Resources>
+</Application>
